@@ -6,7 +6,7 @@ It's been a while since I last played CTF, ngl. Ever since AI got popular in cyb
 
 But this chained blackbox rev series? This was my kind of fight. Dynamic analysis, super duper vague clues, and enough room to overthink every tiny detail. AI wasn't getting a free win on this one lmao. I was reading those clues like a late reply from someone I like. Why that word? Why that number? Does it mean something or am I just delulu? Apparently the overthinking skills finally found a useful place.
 
-Huge admiration for **#Torii**, the author behind these chained blackbox rev challenges. Making me stare at a clue, doubt myself, then finally go "ohhh, that's what it meant" was such a good experience. Got me enjoying the whole struggle again.
+Huge admiration for **caramellia.site**, the author behind these chained blackbox rev challenges. Making me stare at a clue, doubt myself, then finally go "ohhh, that's what it meant" was such a good experience. Got me enjoying the whole struggle again.
 
 ## How it started
 
