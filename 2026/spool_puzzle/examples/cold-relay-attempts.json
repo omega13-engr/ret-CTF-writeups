@@ -1,0 +1,152 @@
+[
+  {
+    "kind": "value bytes",
+    "source": "archives/cold_relay_hex_attempts_04.jsonl",
+    "input_line": 1,
+    "reply_line": 2,
+    "template": "{values_le_hex}",
+    "payload": "59125f1259128300",
+    "reply": "Signal lost. Reconnect for a fresh record.\n",
+    "selected_tag": 769,
+    "selected_trace": [
+      {
+        "sequence": 7729,
+        "step": 4,
+        "value": 4697
+      },
+      {
+        "sequence": 7730,
+        "step": 5,
+        "value": 4703
+      },
+      {
+        "sequence": 7731,
+        "step": 6,
+        "value": 4697
+      },
+      {
+        "sequence": 7732,
+        "step": 7,
+        "value": 131
+      }
+    ]
+  },
+  {
+    "kind": "RVA and hex mask",
+    "source": "archives/mask_submission_attempts_20261202T080310Z.jsonl",
+    "input_line": 1,
+    "reply_line": 1,
+    "template": "{rva} {mask_hex}",
+    "payload": "0x2e4 0x780",
+    "reply": "Signal lost. Reconnect for a fresh record.\n",
+    "selected_tag": 740,
+    "selected_trace": [
+      {
+        "sequence": 22157,
+        "step": 8,
+        "value": 73
+      },
+      {
+        "sequence": 22158,
+        "step": 9,
+        "value": 73
+      },
+      {
+        "sequence": 22159,
+        "step": 10,
+        "value": 60
+      },
+      {
+        "sequence": 22160,
+        "step": 11,
+        "value": 33
+      }
+    ]
+  },
+  {
+    "kind": "RVA and decimal mask",
+    "source": "archives/mask_submission_attempts_20261202T080310Z.jsonl",
+    "input_line": 2,
+    "reply_line": 2,
+    "template": "{rva_dec} {mask}",
+    "payload": "689 7",
+    "reply": "Signal lost. Reconnect for a fresh record.\n",
+    "selected_tag": 689,
+    "selected_trace": [
+      {
+        "sequence": 35729,
+        "step": 1,
+        "value": 486
+      },
+      {
+        "sequence": 35730,
+        "step": 2,
+        "value": 230
+      },
+      {
+        "sequence": 35731,
+        "step": 3,
+        "value": 486
+      }
+    ]
+  },
+  {
+    "kind": "packed integer",
+    "source": "archives/cold_relay_packed_10284_20261203_125224.jsonl",
+    "input_line": 1,
+    "reply_line": 2,
+    "template": "{packed_dec}",
+    "payload": "260103",
+    "reply": "Signal lost. Reconnect for a fresh record.\n",
+    "selected_tag": 127,
+    "selected_trace": [
+      {
+        "sequence": 13240,
+        "step": 1,
+        "value": 357
+      },
+      {
+        "sequence": 13241,
+        "step": 2,
+        "value": 101
+      },
+      {
+        "sequence": 13242,
+        "step": 3,
+        "value": 357
+      }
+    ]
+  },
+  {
+    "kind": "decoded frame",
+    "source": "archives/cold_relay_decoded_attempts_01.jsonl",
+    "input_line": 1,
+    "reply_line": 2,
+    "template": "{decoded_hex}",
+    "payload": "60007b226d617070696e67223a5b22307837306464222c22307837316237222c22307837326430222c22307837313631222c22307837306566225d2c22696d6167655f62617365223a22307837303030222c2274726163655f696e646578223a317d7800b701ce830b001e00845e65290400f52db701cd830a002f00a620610109003f00b701cb8308003d00845e682907008c00845e66290500012e953fba3003005c01845e67290600f52da62063010b003f00a62062010a000500953fb83001005c01a620600108003f00b701cc8309003d00953fb93002005c00",
+    "reply": "Signal lost. Reconnect for a fresh record.\n",
+    "selected_tag": 439,
+    "selected_trace": [
+      {
+        "sequence": 33739,
+        "step": 8,
+        "value": 61
+      },
+      {
+        "sequence": 33740,
+        "step": 9,
+        "value": 61
+      },
+      {
+        "sequence": 33741,
+        "step": 10,
+        "value": 47
+      },
+      {
+        "sequence": 33742,
+        "step": 11,
+        "value": 30
+      }
+    ]
+  }
+]

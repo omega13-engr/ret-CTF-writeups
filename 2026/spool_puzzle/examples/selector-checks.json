@@ -1,0 +1,101 @@
+{
+  "chrome_echo": {
+    "samples": 20,
+    "parameters": {
+      "n": 35,
+      "k": 23,
+      "t": 6,
+      "rotation": 11
+    },
+    "selector_rule": "owner_ids[bisect_right(page_offsets,fault_offset)-1]",
+    "selector_matches_structural_anchor": 20,
+    "alternative_rules_matches_out_of_20": {
+      "strictly_less_page_start": 19,
+      "page_index_instead_of_owner": 1
+    },
+    "selector_notes": "Use the owner of the greatest page start less than or equal to the fault offset. Sample 019 proves equality belongs to the new page."
+  },
+  "cold_relay": {
+    "samples": 20,
+    "parameters": {
+      "n": 34,
+      "k": 22,
+      "t": 6,
+      "rotation": 10
+    },
+    "selector_rule": "int(mapping[trace_index],16) - int(image_base,16)",
+    "selector_matches_structural_anchor": 20,
+    "alternative_rules_matches_out_of_20": {
+      "absolute_address": 0,
+      "mapping_index": 0
+    },
+    "selector_notes": "Interpret mapping and image_base as hexadecimal addresses. The selector is the relative address, not the absolute address or mapping index."
+  },
+  "dead_channel": {
+    "samples": 20,
+    "parameters": {
+      "n": 38,
+      "k": 24,
+      "t": 7,
+      "rotation": 12
+    },
+    "selector_rule": "first one-based i where sum(append_sizes[:i]) > budget",
+    "selector_matches_structural_anchor": 20,
+    "alternative_rules_matches_out_of_20": {
+      "successful_count": 0,
+      "reject_exact_fit": 18,
+      "all_append_count": 4
+    },
+    "selector_notes": "The selector is the first failing append number, including that failed attempt. Exact fills succeed. Every capture eventually overflows; no-overflow behavior is unknown."
+  },
+  "eye_of_raijin": {
+    "samples": 20,
+    "parameters": {
+      "n": 43,
+      "k": 27,
+      "t": 8,
+      "rotation": 15
+    },
+    "selector_rule": "walk entry through 3-byte [next_index,value,enabled] nodes; sum values where enabled==1; stop before revisiting a node",
+    "selector_matches_structural_anchor": 20,
+    "alternative_rules_matches_out_of_20": {
+      "stop_at_disabled": 2,
+      "include_disabled_values": 0
+    },
+    "selector_notes": "Follow next_index even when enabled==0. Every capture reaches a cycle, including a self-loop in sample 018. 0xff occurs in pointer fields outside reachable paths and is a likely terminator, not a tested reachable termination case."
+  },
+  "false_dawn": {
+    "samples": 20,
+    "parameters": {
+      "n": 40,
+      "k": 26,
+      "t": 7,
+      "rotation": 14
+    },
+    "selector_rule": "sum(weights[str(handle)] for handle in unreleased_handles)",
+    "selector_matches_structural_anchor": 20,
+    "alternative_rules_matches_out_of_20": {
+      "outstanding_count": 0,
+      "sum_handle_ids": 0,
+      "xor_weights": 0
+    },
+    "selector_notes": "Replay acquire/release operations. All captures acquire eight distinct handles and release six, leaving two. Sum their weights; duplicate acquisition and invalid release semantics are not covered."
+  },
+  "shadow_ledger": {
+    "samples": 20,
+    "parameters": {
+      "n": 39,
+      "k": 25,
+      "t": 7,
+      "rotation": 13
+    },
+    "selector_rule": "state=seed; for i in read_order: state=ROL8(state,1) XOR rom[i]",
+    "selector_matches_structural_anchor": 20,
+    "alternative_rules_matches_out_of_20": {
+      "xor_without_rotation": 0,
+      "add_mod_256": 0,
+      "rotate_xor_natural_order": 0
+    },
+    "selector_notes": "Rotate the accumulator left by one bit within eight bits before each XOR. All read_order arrays are permutations of 0..7. Output zero is valid (sample 008)."
+  }
+}

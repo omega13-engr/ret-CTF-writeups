@@ -1,0 +1,145 @@
+{
+  "challenge": "cold-relay",
+  "profile": {
+    "modulus": 257,
+    "evaluation_points": 34,
+    "coefficient_bytes": 22,
+    "correctable_errors": 6,
+    "left_rotation": 10
+  },
+  "header": {
+    "mapping": [
+      "0x820c",
+      "0x80ad",
+      "0x832b",
+      "0x821a",
+      "0x8217"
+    ],
+    "image_base": "0x8000",
+    "trace_index": 3
+  },
+  "selected_id": 538,
+  "selected_id_hex": "0x21a",
+  "selection": {
+    "address": "0x821a",
+    "image_base": "0x8000",
+    "header_selection_verified": true
+  },
+  "selected_trace": [
+    {
+      "sequence": 30647,
+      "step": 1,
+      "value": 506
+    },
+    {
+      "sequence": 30648,
+      "step": 2,
+      "value": 250
+    },
+    {
+      "sequence": 30649,
+      "step": 3,
+      "value": 506
+    }
+  ],
+  "selected_values_le_hex": "fa01fa00fa01",
+  "diagnosis": {
+    "family": "WIDTH",
+    "final_tick": 30649,
+    "impact": 256
+  },
+  "answer": "WIDTH 30649 256",
+  "trace_groups": {
+    "0x21a": [
+      {
+        "sequence": 30647,
+        "step": 1,
+        "value": 506
+      },
+      {
+        "sequence": 30648,
+        "step": 2,
+        "value": 250
+      },
+      {
+        "sequence": 30649,
+        "step": 3,
+        "value": 506
+      }
+    ],
+    "0x2109": [
+      {
+        "sequence": 16643,
+        "step": 1,
+        "value": 390
+      },
+      {
+        "sequence": 16644,
+        "step": 2,
+        "value": 134
+      },
+      {
+        "sequence": 16645,
+        "step": 3,
+        "value": 390
+      }
+    ],
+    "0x3ff8": [
+      {
+        "sequence": 8627,
+        "step": 1,
+        "value": 450
+      },
+      {
+        "sequence": 8628,
+        "step": 2,
+        "value": 194
+      },
+      {
+        "sequence": 8629,
+        "step": 3,
+        "value": 450
+      }
+    ],
+    "0x5ee7": [
+      {
+        "sequence": 36154,
+        "step": 8,
+        "value": 37
+      },
+      {
+        "sequence": 36155,
+        "step": 9,
+        "value": 37
+      },
+      {
+        "sequence": 36156,
+        "step": 10,
+        "value": 20
+      },
+      {
+        "sequence": 36157,
+        "step": 11,
+        "value": 19
+      }
+    ]
+  },
+  "decoy_spacing_matches": true,
+  "selected_trace_hex": "1a02b7770100fa011a02b8770200fa001a02b9770300fa01",
+  "payload_hex": "60007b226d617070696e67223a5b22307838323063222c22307838306164222c22307838333262222c22307838323161222c22307838323137225d2c22696d6167655f62617365223a22307838303030222c2274726163655f696e646578223a337d68000921034101008601f83fb4210200c200e75e3d8d0b0013001a02b7770100fa01e75e3a8d0800250009210441020086001a02b8770200fa001a02b9770300fa01e75e3c8d0a001400f83fb5210300c201f83fb3210100c2010921054103008601e75e3b8d09002500",
+  "corrected_errors_per_block": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+  ],
+  "padding_bytes": 16,
+  "key_derivation_verified": true,
+  "submission_verified": false
+}

@@ -1,0 +1,139 @@
+{
+  "capture": "chrome_echo/spool_001.txt",
+  "decoded_bytes": 207,
+  "header_length": 81,
+  "header": {
+    "page_offsets": [
+      206,
+      277,
+      464,
+      496,
+      518
+    ],
+    "owner_ids": [
+      3,
+      4,
+      2,
+      1,
+      5
+    ],
+    "fault_offset": 256
+  },
+  "trace_length": 112,
+  "trace_start": 85,
+  "trace_end_exclusive": 197,
+  "padding_bytes": 10,
+  "records_in_wire_order": [
+    {
+      "tag": 7922,
+      "sequence": 14393,
+      "step": 11,
+      "value": 63
+    },
+    {
+      "tag": 23760,
+      "sequence": 20601,
+      "step": 2,
+      "value": 137
+    },
+    {
+      "tag": 15841,
+      "sequence": 4172,
+      "step": 3,
+      "value": 435
+    },
+    {
+      "tag": 23760,
+      "sequence": 20600,
+      "step": 1,
+      "value": 393
+    },
+    {
+      "tag": 7922,
+      "sequence": 14392,
+      "step": 10,
+      "value": 31
+    },
+    {
+      "tag": 3,
+      "sequence": 21083,
+      "step": 11,
+      "value": 16
+    },
+    {
+      "tag": 23760,
+      "sequence": 20602,
+      "step": 3,
+      "value": 393
+    },
+    {
+      "tag": 3,
+      "sequence": 21080,
+      "step": 8,
+      "value": 29
+    },
+    {
+      "tag": 7922,
+      "sequence": 14391,
+      "step": 9,
+      "value": 63
+    },
+    {
+      "tag": 7922,
+      "sequence": 14390,
+      "step": 8,
+      "value": 63
+    },
+    {
+      "tag": 15841,
+      "sequence": 4170,
+      "step": 1,
+      "value": 435
+    },
+    {
+      "tag": 3,
+      "sequence": 21082,
+      "step": 10,
+      "value": 14
+    },
+    {
+      "tag": 3,
+      "sequence": 21081,
+      "step": 9,
+      "value": 29
+    },
+    {
+      "tag": 15841,
+      "sequence": 4171,
+      "step": 2,
+      "value": 179
+    }
+  ],
+  "selected_tag": 3,
+  "selected_trace": [
+    {
+      "tag": 3,
+      "sequence": 21080,
+      "step": 8,
+      "value": 29
+    },
+    {
+      "tag": 3,
+      "sequence": 21081,
+      "step": 9,
+      "value": 29
+    },
+    {
+      "tag": 3,
+      "sequence": 21082,
+      "step": 10,
+      "value": 14
+    },
+    {
+      "tag": 3,
+      "sequence": 21083,
+      "step": 11,
+      "value": 16
+    }
+  ]
+}
